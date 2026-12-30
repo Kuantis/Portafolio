@@ -15,11 +15,13 @@ addEventListener('hashchange', personalizar);
 if (self === top) {
   const barra = document.createElement('aside');
   barra.className = 'muestra';
-  barra.innerHTML = '<span>Diseño de muestra hecho por Kuantis. Fotos, textos y horarios de ejemplo.</span><a>Ver otros estilos</a>';
+  barra.innerHTML = '<span>Diseño de muestra hecho por Kuantis. Fotos, textos y horarios de ejemplo.</span><nav aria-label="Kuantis"><a>Ver otros estilos</a><a class="quiero" target="_blank" rel="noopener">Quiero esta página</a></nav>';
   const enlazar = () => {
     const p = new URLSearchParams(location.hash.slice(1));
     p.set('ver', document.body.dataset.id);
     $('a', barra).href = '../#' + p;
+    const n = (p.get('n') || '').trim().slice(0, 60);
+    $('.quiero', barra).href = 'https://wa.me/573001488001?text=' + encodeURIComponent(`Hola Jesus David, vi la muestra de página web${n ? ' de ' + n : ''} y me interesa.`);
   };
   enlazar(); addEventListener('hashchange', enlazar);
   document.body.prepend(barra);
