@@ -4,46 +4,47 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#22242E">
+<meta name="theme-color" content="#0C4A52">
 <title>Electricista, diseño de muestra</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D3BE0'/%3E%3Cpath d='M10 7v18M22 7 11 16l11 9' stroke='white' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231C1310'/%3E%3Cpath d='M10 7v18M22 7 11 16l11 9' stroke=%27%23F1E4DA%27 stroke-width='4' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&display=swap">
 <link rel="stylesheet" href="../assets/base.css">
-<style>
-body{--luz:0;font:400 1.0625rem/1.55 Saira,sans-serif;background:#2A2D3A;color:#F2F3F8}
-.w{padding-inline:clamp(1.1rem,5vw,5rem)}
-.hero{position:relative;isolation:isolate;display:grid;gap:1.5rem;padding-block:0 3rem;overflow:hidden}
-.hero::before,.hero>img{content:"";position:absolute;inset:0;z-index:-2}.hero>img{object-position:60% 30%;filter:brightness(.42) saturate(.6)}
-.hero>img.luz{z-index:-1;filter:brightness(.72) saturate(1.1) sepia(.18);opacity:var(--luz);transition:opacity .4s}
-header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.1rem;font-weight:600}
-h1,h2{font-stretch:75%;font-weight:750;line-height:.95;letter-spacing:-.01em}h1{font-size:clamp(3.2rem,9vw,6rem);max-width:11ch}h2{font-size:clamp(2.3rem,5.4vw,4.2rem)}
-.hero p{max-width:34ch;font-size:1.2rem}
-.panel{background:#C9CCD6;color:#1B1D27;border-radius:10px;padding:clamp(1rem,2vw,1.6rem);display:grid;gap:.5rem}
-.panel button{display:grid;grid-template-columns:1fr 84px;align-items:center;gap:1rem;min-height:60px;padding:.4rem .5rem .4rem 1rem;text-align:left;background:#E5E7ED;border-radius:6px;font-weight:600;font-size:1.12rem}
-.panel button:hover{background:#F2F3F7}
-.panel i{height:42px;border-radius:5px;background:#1B1D27;position:relative;overflow:hidden}.panel i::before{content:"";position:absolute;inset:5px 50% 5px 5px;border-radius:3px;background:#6A6F82;transition:transform .22s cubic-bezier(.3,1.6,.5,1),background .2s}
-.panel [aria-pressed=true] i::before{transform:translateX(calc(100% + 0px));background:#FFC21A}
-.lum{min-height:1.6em;font-weight:500;padding:.3rem .5rem 0}
-.bt{min-height:56px;padding:.8rem 1.8rem;border-radius:6px;background:#FFC21A;color:#1B1D27;font-weight:700;font-size:1.1rem}.bt:hover{background:#FFD65E}
-.seg{background:#FFC21A;color:#1B1D27;padding-block:clamp(4rem,8vw,7rem);display:grid;gap:2rem}.seg li{padding:1rem 0;border-top:2px solid #1B1D27;font-size:1.2rem;font-weight:500}
-.co{padding-block:clamp(4rem,8vw,7rem);display:grid;gap:2rem}.co p{max-width:56ch;font-size:1.15rem}
-footer{border-top:1px solid #555A70;padding-block:1.8rem;display:flex;flex-wrap:wrap;gap:.5rem 2.5rem}
-@media(min-width:900px){.hero{grid-template-columns:1.15fr 1fr;align-items:center;min-height:min(100svh,860px);grid-template-rows:auto 1fr;column-gap:4rem}header{grid-column:1/-1}.seg,.co{grid-template-columns:1fr 1.4fr}}
-</style>
+<style>:root{--fd:"Hanken Grotesk";--ft:"Hanken Grotesk";--b:#0C4A52;--x:#F4EFE4;--m:#B9D3D2;--l:#2F6C73;--a:#F4EFE4;--ai:#0C3A40;--c:#F0DDBB;--ci:#2B2417;--ca:#7D4B0C;}
+body{font:400 1.0625rem/1.7 var(--ft),sans-serif;background:var(--b);color:var(--x)}
+.w{padding-inline:clamp(1.5rem,6vw,7rem)}
+h1,h2,h3{font-family:var(--fd),sans-serif;font-weight:var(--p,300);letter-spacing:var(--k,-.03em);line-height:1.08}
+h1{font-size:clamp(2.7rem,5.8vw,5.5rem);max-width:13ch}h2{font-size:clamp(2rem,3.9vw,3.5rem);max-width:17ch}h3{font-size:clamp(1.45rem,2.3vw,2rem);line-height:1.2}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem;padding-block:1.75rem}header>span{font-size:1.15rem;font-weight:500;line-height:1.35}
+header a{text-decoration-thickness:1px;text-underline-offset:.35em;padding:.6rem 0;white-space:nowrap}
+.bt{display:inline-flex;align-items:center;min-height:54px;padding:.9rem 2rem;border-radius:var(--r,99px);background:var(--a);color:var(--ai);font-weight:500;text-decoration:none;transition:opacity .3s}.bt:hover{opacity:.84}
+.tit{display:grid;gap:1.75rem;justify-items:start}.tit p{max-width:38ch;font-size:1.15rem}
+.lleno{position:relative;min-height:100svh;display:grid;grid-template-rows:auto 1fr;isolation:isolate;overflow:hidden}
+.lleno>img{position:absolute;inset:0;z-index:-2;animation:entra 2.4s cubic-bezier(.16,1,.3,1)}@keyframes entra{from{transform:scale(1.07)}}
+.lleno::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,var(--b) 2%,color-mix(in srgb,var(--b) 66%,transparent) 36%,color-mix(in srgb,var(--b) 8%,transparent) 66%,color-mix(in srgb,var(--b) 14%,transparent) 82%,color-mix(in srgb,var(--b) 74%,transparent))}
+.lleno .tit{align-self:end;padding-bottom:clamp(2.5rem,6vw,5.5rem)}
+.s{padding-block:clamp(5.5rem,12vw,11rem)}.suave{color:var(--m)}
+.dos{display:grid;gap:2.5rem}.dos p{max-width:50ch;font-size:1.2rem;color:var(--m)}
+.lista li{display:grid;gap:.4rem;padding-block:1.9rem;border-top:1px solid var(--l)}.lista li:last-child{border-bottom:1px solid var(--l)}.lista p{color:var(--m);max-width:46ch}
+.cols{display:grid;gap:2.75rem;margin-top:clamp(3rem,6vw,5rem)}.cols p{color:var(--m);max-width:34ch;margin-top:.6rem}
+.fotos{display:grid;gap:3rem;margin-top:clamp(3rem,6vw,5rem)}.fotos figure>div{height:clamp(300px,82vw,440px);overflow:hidden}.fotos figcaption{padding-top:1.1rem;display:grid;gap:.3rem}.fotos p{color:var(--m)}
+.par{display:grid}.par>figure{height:clamp(340px,92vw,540px)}.par>div{padding-block:clamp(4rem,8vw,7rem);display:grid;gap:2.25rem;align-content:center}.par li{padding-block:1.2rem;border-top:1px solid var(--l);max-width:46ch}
+.ancha{height:clamp(320px,58vw,800px)}
+.cita{background:var(--c);color:var(--ci)}
+.frase{font:var(--p,300) clamp(1.8rem,4.3vw,3.8rem)/1.5 var(--fd),sans-serif;letter-spacing:var(--k,-.03em);max-width:24ch}
+.frase select{appearance:none;border:0;border-bottom:1.5px solid var(--ca);border-radius:0;background:none;color:var(--ca);font:inherit;letter-spacing:inherit;line-height:1.25;min-height:46px;cursor:pointer;max-width:100%;field-sizing:content;text-overflow:ellipsis}.frase option{font-size:1rem;color:#222;background:#fff}
+.cita .bt{margin-top:2.5rem;background:var(--ci);color:var(--c)}
+footer{display:grid;gap:1.75rem;padding-block:4rem}footer dt{color:var(--m)}footer dd,footer strong{font-size:1.1rem;font-weight:500}
+@media(min-width:900px){.dos{grid-template-columns:1fr 1fr;align-items:end;gap:4rem}.lista li{grid-template-columns:1fr 1fr;align-items:baseline;gap:4rem}.cols{grid-template-columns:repeat(var(--n,3),1fr)}.fotos{grid-template-columns:7fr 5fr 5fr;gap:2rem;align-items:end}.fotos figure>div{height:clamp(300px,30vw,480px)}.fotos figure:first-child>div{height:clamp(400px,42vw,660px)}.par{grid-template-columns:7fr 5fr}.par>figure{height:auto;min-height:680px}.par.inv{grid-template-columns:5fr 7fr}.par.inv>figure{order:2}footer{grid-template-columns:repeat(4,auto);justify-content:space-between}}
+.lampara{position:relative;isolation:isolate;min-height:100svh;display:grid;grid-template-rows:auto 1fr;overflow:hidden}.lampara>img{position:absolute;inset:0;z-index:-1;object-position:26% 50%;animation:prende 2.6s ease-out}@keyframes prende{from{filter:brightness(.35)}}.lampara .tit{align-self:end;padding-bottom:clamp(2.5rem,6vw,5.5rem)}@media(max-width:899px){.lampara>img{height:74%;-webkit-mask:linear-gradient(#000 74%,transparent);mask:linear-gradient(#000 74%,transparent)}}@media(min-width:900px){.lampara .tit{align-self:center;margin-left:42%}}</style>
 </head>
 <body data-id="electricista-panel" data-nombre="Electricista Ejemplo">
-<main><section class="hero w"><img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1700&q=72&auto=format&fit=crop" alt=""><img class="luz" src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1700&q=72&auto=format&fit=crop" alt="Electricista con casco trabajando en una caja eléctrica"><header><span data-n></span><span data-t></span></header><div style="display:grid;gap:1.3rem;justify-items:start"><h1>Encienda lo que necesita</h1><p>Active los servicios que le hacen falta en <span data-c></span> y envíenos la lista.</p><button class="bt" id="b" data-wa="">Enviar mi lista</button></div>
-<div class="panel" id="panel" role="group" aria-label="Servicios"><button aria-pressed="true"><span>Se va la luz a ratos</span><i></i></button><button aria-pressed="false"><span>Enchufes nuevos</span><i></i></button><button aria-pressed="false"><span>Lámparas y abanicos</span><i></i></button><button aria-pressed="false"><span>Cambio de panel</span><i></i></button><button aria-pressed="false"><span>Cargador para auto eléctrico</span><i></i></button><p class="lum" id="l" aria-live="polite"></p></div></section>
-<section class="seg w"><h2>Señales para no esperar</h2><ul><li>Un enchufe caliente, manchado o que huele a quemado.</li><li>El mismo interruptor se dispara una y otra vez.</li><li>Las luces bajan cuando prende un equipo.</li><li>Siente corriente al tocar un aparato.</li></ul></section>
-<section class="co w"><h2>Precio antes de empezar</h2><p>Revisamos, le explicamos qué encontramos y le damos el costo por escrito. Al terminar probamos cada punto frente a usted y dejamos el área limpia.</p></section></main>
-<footer class="w"><span data-n></span><span data-c></span><span>Lunes a sábado, 8:00 a. m. a 5:00 p. m.</span></footer>
+<main><section class="lampara"><img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=2000&q=72&auto=format&fit=crop" alt="Lámpara colgante encendida sobre una pared verde azulada"><header class="w"><span data-n></span><a href="#pedir">Pedir visita</a></header><div class="tit w"><h1>Luz donde la necesita</h1><p>Electricidad residencial y comercial en <span data-c></span>.</p><a class="bt" href="#pedir">Pedir visita</a></div></section><section class="s dos w"><h2>Seguridad que no se ve, pero se siente</h2><p>Revisamos, explicamos y dejamos cada circuito identificado. Usted sabe qué se hizo y cuánto cuesta antes de empezar.</p></section><section class="s w"><h2>Trabajos</h2><div class="fotos"><figure><div><img loading="lazy" src="https://images.unsplash.com/photo-1540932239986-30128078f3c5?w=1000&q=72&auto=format&fit=crop" alt="Lámparas colgantes de cobre"></div><figcaption><h3>Iluminación</h3><p>Lámparas, puntos de luz y reguladores.</p></figcaption></figure><figure><div><img loading="lazy" src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1000&q=72&auto=format&fit=crop" alt="Electricista revisa una caja eléctrica"></div><figcaption><h3>Reparaciones</h3><p>Cortes, chispas y enchufes que fallan.</p></figcaption></figure><figure><div><img loading="lazy" src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=1000&q=72&auto=format&fit=crop" alt="Lámpara de lectura sobre pared blanca"></div><figcaption><h3>Instalaciones</h3><p>Paneles, enchufes y equipos nuevos.</p></figcaption></figure></div></section><section class="cita s" id="pedir"><form id="cita" class="w" data-msg="Hola. Necesito {m} y me conviene {h}."><h2 class="vh">Escríbanos</h2><div class="frase">Necesito <label class="vh" for="m">Motivo</label><select id="m" name="m"><option>cambiar unas lámparas</option><option>revisar un corte de luz</option><option>instalar enchufes</option><option>renovar el panel</option></select> y me conviene <label class="vh" for="h">Cuándo</label><select id="h" name="h"><option>lo antes posible</option><option>esta semana</option><option>la próxima semana</option></select>.</div><button class="bt" data-wa="">Enviar por WhatsApp</button></form></section></main><footer class="w"><strong data-n></strong><dl><dt>Ciudad</dt><dd data-c></dd></dl><dl><dt>Teléfono</dt><dd data-t></dd></dl><dl><dt>Horario</dt><dd>Lunes a viernes, 8:00 a. m. a 5:00 p. m.</dd></dl></footer>
 <script src="../assets/demo.js"></script>
 <script>
-const B=$$('#panel button');const u=()=>{const s=B.filter(b=>b.getAttribute('aria-pressed')==='true').map(b=>b.textContent.trim());document.body.style.setProperty('--luz',s.length/B.length);$('#l').textContent=s.length===0?'Todo apagado. Active al menos un servicio.':s.length===1?'1 servicio en su lista':s.length+' servicios en su lista';$('#b').dataset.wa=s.length?'Hola, necesito: '+s.join(', ').toLowerCase():'Hola, necesito un electricista'};
-B.forEach(b=>b.addEventListener('click',()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');u()}));u();
+const f=$('#cita'),w=()=>{f.querySelector('button').dataset.wa=f.dataset.msg.replace('{m}',f.m.value).replace('{h}',f.h.value)};f.addEventListener('change',w);f.addEventListener('submit',e=>e.preventDefault());w();
 </script>
 </body>
 </html>

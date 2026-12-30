@@ -2,3 +2,7 @@
 .agents/
 skills-lock.json
 node_modules/
+PRODUCT.md
+DESIGN.md
+.impeccable/
+propuestas/

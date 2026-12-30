@@ -4,44 +4,47 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0F3A2E">
-<title>Spa y estética, diseño de muestra</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D3BE0'/%3E%3Cpath d='M10 7v18M22 7 11 16l11 9' stroke='white' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#14201B">
+<title>Spa, diseño de muestra</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231C1310'/%3E%3Cpath d='M10 7v18M22 7 11 16l11 9' stroke=%27%23F1E4DA%27 stroke-width='4' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Mulish:wght@400;500&display=swap">
 <link rel="stylesheet" href="../assets/base.css">
-<style>
-body{font:400 1.0625rem/1.6 "Hanken Grotesk",sans-serif;background:#0F3A2E;color:#E7DBFB}
-h1,h2,.lista button{font-family:Syne,sans-serif;font-weight:700;letter-spacing:-.03em;line-height:1}
-.w{padding-inline:clamp(1.1rem,4vw,4rem)}
-header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.25rem}header span{font:700 1.2rem Syne}
-.menu{display:grid;gap:1.5rem;padding-block:.5rem clamp(3rem,6vw,5rem)}
-h1{font-size:clamp(1.5rem,2.6vw,2.1rem);max-width:22ch;line-height:1.15;letter-spacing:-.02em}
-.lista li{border-top:1px solid #3F7060}.lista li:last-child{border-bottom:1px solid #3F7060}
-.lista button{width:100%;text-align:left;padding:.28em 0;font-size:clamp(2rem,5.9vw,5.2rem);color:#8FB5A5;transition:color .25s,transform .5s cubic-bezier(.16,1,.3,1)}
-.lista button:hover{color:#E7DBFB}.lista button[aria-pressed=true]{color:#D3B8FF;transform:translateX(.18em)}
-.marco{position:relative;height:clamp(300px,70vw,420px);border-radius:200px 200px 12px 12px;overflow:hidden;background:#1B5040}
-.marco img{position:absolute;inset:0;opacity:0;transform:scale(1.06);transition:opacity .5s,transform .9s cubic-bezier(.16,1,.3,1)}.marco img.on{opacity:1;transform:none}
-.det{display:grid;gap:1.1rem;justify-items:start;align-content:start}.det p{min-height:5em;max-width:42ch;font-size:1.1rem}
-.bt{min-height:52px;padding:.85rem 1.7rem;border-radius:99px;background:#D3B8FF;color:#0F3A2E;font-weight:600}.bt:hover{background:#F0E6FF}
-.rit{background:#D3B8FF;color:#0C3026;display:grid;gap:2rem;padding-block:clamp(4rem,9vw,8rem)}
-h2{font-size:clamp(2.1rem,5.4vw,4.6rem)}.rit p{max-width:52ch;font-size:1.15rem}
-.dat{display:grid;gap:1.4rem;padding-block:clamp(3rem,6vw,5rem)}.dat dt{color:#A9CDBE}.dat dd{font:500 1.35rem/1.3 Syne}
-@media(min-width:900px){.menu{grid-template-columns:1.7fr 1fr;column-gap:4rem}h1{grid-column:1/-1}.lado{display:grid;gap:1.75rem;align-content:start}.marco{height:clamp(320px,34vw,480px)}.rit{grid-template-columns:1.2fr 1fr;align-items:end}.dat{grid-template-columns:repeat(3,1fr)}}
-</style>
+<style>:root{--fd:"Tenor Sans";--ft:"Mulish";--b:#14201B;--x:#ECE9DC;--m:#BFC8B9;--l:#3B4C43;--a:#ECE9DC;--ai:#14201B;--c:#C9D0BC;--ci:#14201B;--ca:#35513F;--p:400;--k:-.02em;}
+body{font:400 1.0625rem/1.7 var(--ft),sans-serif;background:var(--b);color:var(--x)}
+.w{padding-inline:clamp(1.5rem,6vw,7rem)}
+h1,h2,h3{font-family:var(--fd),sans-serif;font-weight:var(--p,300);letter-spacing:var(--k,-.03em);line-height:1.08}
+h1{font-size:clamp(2.7rem,5.8vw,5.5rem);max-width:13ch}h2{font-size:clamp(2rem,3.9vw,3.5rem);max-width:17ch}h3{font-size:clamp(1.45rem,2.3vw,2rem);line-height:1.2}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem;padding-block:1.75rem}header>span{font-size:1.15rem;font-weight:500;line-height:1.35}
+header a{text-decoration-thickness:1px;text-underline-offset:.35em;padding:.6rem 0;white-space:nowrap}
+.bt{display:inline-flex;align-items:center;min-height:54px;padding:.9rem 2rem;border-radius:var(--r,99px);background:var(--a);color:var(--ai);font-weight:500;text-decoration:none;transition:opacity .3s}.bt:hover{opacity:.84}
+.tit{display:grid;gap:1.75rem;justify-items:start}.tit p{max-width:38ch;font-size:1.15rem}
+.lleno{position:relative;min-height:100svh;display:grid;grid-template-rows:auto 1fr;isolation:isolate;overflow:hidden}
+.lleno>img{position:absolute;inset:0;z-index:-2;animation:entra 2.4s cubic-bezier(.16,1,.3,1)}@keyframes entra{from{transform:scale(1.07)}}
+.lleno::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,var(--b) 2%,color-mix(in srgb,var(--b) 66%,transparent) 36%,color-mix(in srgb,var(--b) 8%,transparent) 66%,color-mix(in srgb,var(--b) 14%,transparent) 82%,color-mix(in srgb,var(--b) 74%,transparent))}
+.lleno .tit{align-self:end;padding-bottom:clamp(2.5rem,6vw,5.5rem)}
+.s{padding-block:clamp(5.5rem,12vw,11rem)}.suave{color:var(--m)}
+.dos{display:grid;gap:2.5rem}.dos p{max-width:50ch;font-size:1.2rem;color:var(--m)}
+.lista li{display:grid;gap:.4rem;padding-block:1.9rem;border-top:1px solid var(--l)}.lista li:last-child{border-bottom:1px solid var(--l)}.lista p{color:var(--m);max-width:46ch}
+.cols{display:grid;gap:2.75rem;margin-top:clamp(3rem,6vw,5rem)}.cols p{color:var(--m);max-width:34ch;margin-top:.6rem}
+.fotos{display:grid;gap:3rem;margin-top:clamp(3rem,6vw,5rem)}.fotos figure>div{height:clamp(300px,82vw,440px);overflow:hidden}.fotos figcaption{padding-top:1.1rem;display:grid;gap:.3rem}.fotos p{color:var(--m)}
+.par{display:grid}.par>figure{height:clamp(340px,92vw,540px)}.par>div{padding-block:clamp(4rem,8vw,7rem);display:grid;gap:2.25rem;align-content:center}.par li{padding-block:1.2rem;border-top:1px solid var(--l);max-width:46ch}
+.ancha{height:clamp(320px,58vw,800px)}
+.cita{background:var(--c);color:var(--ci)}
+.frase{font:var(--p,300) clamp(1.8rem,4.3vw,3.8rem)/1.5 var(--fd),sans-serif;letter-spacing:var(--k,-.03em);max-width:24ch}
+.frase select{appearance:none;border:0;border-bottom:1.5px solid var(--ca);border-radius:0;background:none;color:var(--ca);font:inherit;letter-spacing:inherit;line-height:1.25;min-height:46px;cursor:pointer;max-width:100%;field-sizing:content;text-overflow:ellipsis}.frase option{font-size:1rem;color:#222;background:#fff}
+.cita .bt{margin-top:2.5rem;background:var(--ci);color:var(--c)}
+footer{display:grid;gap:1.75rem;padding-block:4rem}footer dt{color:var(--m)}footer dd,footer strong{font-size:1.1rem;font-weight:500}
+@media(min-width:900px){.dos{grid-template-columns:1fr 1fr;align-items:end;gap:4rem}.lista li{grid-template-columns:1fr 1fr;align-items:baseline;gap:4rem}.cols{grid-template-columns:repeat(var(--n,3),1fr)}.fotos{grid-template-columns:7fr 5fr 5fr;gap:2rem;align-items:end}.fotos figure>div{height:clamp(300px,30vw,480px)}.fotos figure:first-child>div{height:clamp(400px,42vw,660px)}.par{grid-template-columns:7fr 5fr}.par>figure{height:auto;min-height:680px}.par.inv{grid-template-columns:5fr 7fr}.par.inv>figure{order:2}footer{grid-template-columns:repeat(4,auto);justify-content:space-between}}
+.menu{padding-bottom:clamp(5.5rem,12vw,11rem);display:grid;gap:2.5rem}.menu button{display:block;width:100%;text-align:left;padding-block:1.1rem;font:400 clamp(1.7rem,3.6vw,3.2rem)/1.15 "Tenor Sans",sans-serif;letter-spacing:-.02em;color:#A3AF9F;border-bottom:1px solid var(--l);transition:color .4s}.menu button:hover,.menu button[aria-pressed=true]{color:var(--x)}.menu figure{position:relative;height:clamp(340px,90vw,480px);overflow:hidden}.menu figure img{position:absolute;inset:0;opacity:0;transition:opacity .8s}.menu figure img.ver{opacity:1}@media(min-width:900px){.menu{grid-template-columns:1fr 1fr;gap:6rem;align-items:center}.menu figure{height:640px}}</style>
 </head>
-<body data-id="estetica-jardin" data-nombre="Spa Estético Ejemplo">
-<header class="w"><span data-n></span><a href="#visita">Horario</a></header>
-<main><section class="menu w"><h1>Una hora sin teléfono, en <span data-c></span>. Escoja por dónde empezar.</h1><ul class="lista" id="lista"><li><button>Facial</button></li><li><button>Masaje</button></li><li><button>Cejas y pestañas</button></li><li><button>Ritual completo</button></li></ul>
-<div class="lado"><div class="marco"><img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=900&q=72&auto=format&fit=crop" alt="Mascarilla facial"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=900&q=72&auto=format&fit=crop" alt="Masaje con aceite"><img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=900&q=72&auto=format&fit=crop" alt="Tratamiento en cabina"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=900&q=72&auto=format&fit=crop" alt="Toalla, vela y tulipanes"></div><div class="det"><p id="txt" aria-live="polite"></p><button class="bt" id="res" data-wa="">Reservar</button></div></div></section>
-<section class="rit w"><h2>Llegue diez minutos antes</h2><p>Le recibimos con una bebida, conversamos sobre alergias y presión, y comenzamos a tiempo. Si va a llegar tarde, escríbanos y buscamos cómo acomodarle.</p></section>
-<dl class="dat w" id="visita"><div><dt>Horario</dt><dd>Martes a domingo, 10:00 a. m. a 7:00 p. m.</dd></div><div><dt>Teléfono</dt><dd data-t></dd></div><div><dt>Ciudad</dt><dd data-c></dd></div></dl></main>
+<body data-id="estetica-jardin" data-nombre="Spa Ejemplo">
+<main><section class="lleno"><img src="https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=2000&q=72&auto=format&fit=crop" alt="Terraza de spa con piscina y vegetación" style="object-position:40% 50%"><header class="w"><span data-n></span><a href="#pedir">Reservar</a></header><div class="tit w"><h1>Una hora que es solo suya</h1><a class="bt" href="#pedir">Reservar</a></div></section><section class="s dos w"><h2>El silencio también es parte del servicio</h2><p>Un espacio pequeño en <span data-c></span>, con luz baja y sin teléfonos. Llegue diez minutos antes y deje el día afuera.</p></section><section class="menu w"><h2 class="vh">Servicios</h2><div><button type="button" aria-pressed="true">Masaje relajante</button><button type="button" aria-pressed="false">Piedras calientes</button><button type="button" aria-pressed="false">Aceites y aromas</button><button type="button" aria-pressed="false">Cuidado de pies</button></div><figure><img class="ver" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1100&q=72&auto=format&fit=crop" alt="Masaje de espalda con aceite"><img loading="lazy" src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=1100&q=72&auto=format&fit=crop" alt="Piedras calientes sobre la espalda"><img loading="lazy" src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=1100&q=72&auto=format&fit=crop" alt="Manos con aceite sobre fondo oscuro"><img loading="lazy" src="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?w=1100&q=72&auto=format&fit=crop" alt="Pies en agua con flores"></figure></section><section class="cita s" id="pedir"><form id="cita" class="w" data-msg="Hola. Quiero reservar {m} para {h}."><h2 class="vh">Escríbanos</h2><div class="frase">Quiero reservar <label class="vh" for="m">Motivo</label><select id="m" name="m"><option>un masaje relajante</option><option>piedras calientes</option><option>aceites y aromas</option><option>cuidado de pies</option></select> para <label class="vh" for="h">Cuándo</label><select id="h" name="h"><option>mí</option><option>dos personas</option><option>un regalo</option></select>.</div><button class="bt" data-wa="">Enviar por WhatsApp</button></form></section></main><footer class="w"><strong data-n></strong><dl><dt>Ciudad</dt><dd data-c></dd></dl><dl><dt>Teléfono</dt><dd data-t></dd></dl><dl><dt>Horario</dt><dd>Lunes a viernes, 8:00 a. m. a 5:00 p. m.</dd></dl></footer>
 <script src="../assets/demo.js"></script>
 <script>
-const X=['Limpieza, mascarilla e hidratación según su tipo de piel. Dura 60 minutos.','Relajante o de tejido profundo, con la presión que usted pida. Dura 60 o 90 minutos.','Diseño según la forma de su rostro, con prueba de sensibilidad antes de comenzar.','Facial, masaje y descanso en cabina. Dura dos horas y media; también para dos personas.'];
-const bs=$$('#lista button');elegir(bs,b=>{const i=bs.indexOf(b);$$('.marco img').forEach((m,j)=>m.classList.toggle('on',i===j));$('#txt').textContent=X[i];$('#res').textContent='Reservar '+b.textContent.toLowerCase();$('#res').dataset.wa=`Hola, quiero reservar: ${b.textContent.toLowerCase()}`});
+const f=$('#cita'),w=()=>{f.querySelector('button').dataset.wa=f.dataset.msg.replace('{m}',f.m.value).replace('{h}',f.h.value)};f.addEventListener('change',w);f.addEventListener('submit',e=>e.preventDefault());w();const bs=$$('.menu button'),fs=$$('.menu img');elegir(bs,b=>fs.forEach((x,i)=>x.classList.toggle('ver',bs[i]===b)));bs.forEach(b=>b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')b.click()}));
 </script>
 </body>
 </html>
