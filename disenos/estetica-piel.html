@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#743C33">
+<title>Clínica estética, diseño de muestra</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D3BE0'/%3E%3Cpath d='M10 7v18M22 7 11 16l11 9' stroke='white' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/base.css">
+<style>
+body{font:400 1.0625rem/1.6 Figtree,sans-serif;background:#743C33;color:#FFEDE4}
+h1,h2,h3{font-family:Marcellus,serif;font-weight:400;line-height:1.05}
+.w{padding-inline:clamp(1.25rem,5vw,5rem)}
+.hero{position:relative;min-height:min(92svh,860px);display:grid;grid-template-rows:auto 1fr;isolation:isolate}
+.hero>img{position:absolute;inset:0;z-index:-2;object-position:50% 25%}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#5D2C25 8%,rgb(93 44 37/.55) 45%,rgb(93 44 37/.15) 75%)}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.4rem}header span{font:400 1.4rem Marcellus}
+.hero div{align-self:end;display:grid;gap:1.3rem;justify-items:start;padding-bottom:clamp(2rem,5vw,4.5rem)}
+h1{font-size:clamp(3rem,8vw,6rem);max-width:10ch}h2{font-size:clamp(2.1rem,5vw,4rem)}
+.hero p{max-width:38ch;font-size:1.15rem}
+.bt{min-height:52px;padding:.85rem 1.8rem;border-radius:4px;background:#FFEDE4;color:#5D2C25;font-weight:600}.bt:hover{background:#fff}
+.busca{background:#F3C9B5;color:#43190F;padding-block:clamp(4rem,9vw,8rem);display:grid;gap:2.5rem}
+.preg{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.75rem}
+.preg button{min-height:48px;padding:.6rem 1.2rem;border:1.5px solid #8A4A3A;border-radius:99px;transition:background .25s,color .25s}
+.preg button:hover{background:#EBB69E}.preg button[aria-pressed=true]{background:#43190F;border-color:#43190F;color:#FFEDE4}
+.resp{display:grid;gap:1.1rem;align-content:center;justify-items:start}.resp h3{font-size:clamp(1.9rem,3.6vw,3rem)}.resp p{max-width:52ch}
+.resp .bt{background:#43190F;color:#FFEDE4}
+.pasos{display:grid}.pasos figure{min-height:340px}.pasos ol{padding-block:clamp(3rem,7vw,6rem);display:grid;gap:2rem;align-content:center}
+.pasos h3{font-size:1.7rem;margin-bottom:.4rem}
+footer{background:#43190F;padding-block:2.5rem;display:flex;flex-wrap:wrap;gap:.6rem 3rem}
+@media(min-width:900px){.busca{grid-template-columns:1fr 1.1fr;gap:5rem}.pasos{grid-template-columns:1.1fr 1fr}}
+</style>
+</head>
+<body data-id="estetica-piel" data-nombre="Clínica Estética Ejemplo">
+<main><section class="hero w"><img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=1800&q=72&auto=format&fit=crop" alt="Mujer con mascarilla facial sobre fondo terracota"><header><span data-n></span><a href="#piel">Tratamientos</a></header><div><h1>Su piel, bien leída</h1><p>Miramos su piel antes de recomendar. Valoración y tratamientos faciales en <span data-c></span>.</p><button class="bt" data-wa="Hola, quiero una valoración de piel">Pedir valoración</button></div></section>
+<section class="busca w" id="piel"><div><h2>¿Qué quiere mejorar?</h2><div class="preg" id="preg"><button>Manchas</button><button>Acné</button><button>Líneas finas</button><button>Piel seca</button><button>Poros</button><button>No estoy segura</button></div></div><div class="resp" aria-live="polite"><h3 id="rt"></h3><p id="rp"></p><button class="bt" id="rb" data-wa="">Preguntar por este tratamiento</button></div></section>
+<section class="pasos"><figure><img loading="lazy" src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1200&q=72&auto=format&fit=crop" alt="Aplicación de una mascarilla facial con brocha"></figure><ol class="w"><li><h3>Valoración</h3><p>Conversamos sobre su rutina, su historial y lo que espera lograr.</p></li><li><h3>Plan por escrito</h3><p>Usted recibe el tratamiento sugerido, las sesiones y el costo antes de comenzar.</p></li><li><h3>Seguimiento</h3><p>Le escribimos después de cada sesión para saber cómo reacciona su piel.</p></li></ol></section></main>
+<footer class="w"><span data-n></span><span data-c></span><span data-t></span><span>Martes a sábado, 9:00 a. m. a 6:00 p. m.</span></footer>
+<script src="../assets/demo.js"></script>
+<script>
+const R={'Manchas':['Exfoliación y despigmentación','Trabaja el tono por etapas. Antes vemos si las manchas son de sol, hormonales o marcas de acné, porque cada una se trata distinto.'],'Acné':['Limpieza profunda','Extracción cuidadosa y control de grasa. Si el acné es severo, le sugerimos consultar también con dermatología.'],'Líneas finas':['Estimulación de colágeno','Opciones que mejoran la textura poco a poco. En la valoración le explicamos beneficios, riesgos y tiempos.'],'Piel seca':['Hidratación facial','Recupera la comodidad de la piel y ajusta su rutina de casa a su tipo de piel.'],'Poros':['Limpieza y renovación','Reduce la obstrucción que hace ver los poros más grandes y mejora la textura.'],'No estoy segura':['Valoración de piel','Es el mejor comienzo. Revisamos su piel y le decimos qué vale la pena tratar y qué no.']};
+elegir($$('#preg button'),b=>{const k=b.textContent,r=R[k];$('#rt').textContent=r[0];$('#rp').textContent=r[1];$('#rb').dataset.wa=`Hola, me interesa: ${r[0].toLowerCase()}`});
+</script>
+</body>
+</html>

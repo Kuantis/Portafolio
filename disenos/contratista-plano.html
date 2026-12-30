@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#12449B">
+<title>Remodelaciones, diseño de muestra</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D3BE0'/%3E%3Cpath d='M10 7v18M22 7 11 16l11 9' stroke='white' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/base.css">
+<style>
+body{font:400 1.0625rem/1.55 "Familjen Grotesk",sans-serif;background:#12449B;color:#EAF2FF}
+.w{padding-inline:clamp(1.1rem,5vw,5rem)}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.1rem;font-weight:600}
+h1,h2{font-weight:700;line-height:.98;letter-spacing:-.03em}h1{font-size:clamp(2.6rem,6.2vw,5.2rem)}h2{font-size:clamp(2rem,4.6vw,3.6rem)}
+.hero{background-image:linear-gradient(#2A5DB6 1px,transparent 1px),linear-gradient(90deg,#2A5DB6 1px,transparent 1px);background-size:32px 32px;padding-bottom:clamp(2.5rem,5vw,4.5rem)}
+.mesa{display:grid;gap:1.75rem;padding-top:.5rem}
+.plano{width:100%;display:block}.plano g{cursor:pointer}.plano rect.h{fill:#12449B;fill-opacity:.75;stroke:#EAF2FF;stroke-width:5;transition:fill .25s}
+.plano g:hover rect.h{fill:#2E67C9}.plano g[aria-pressed=true] rect.h{fill:#FF9E45;fill-opacity:1}.plano text{fill:#EAF2FF;font:600 21px "Familjen Grotesk"}.plano g[aria-pressed=true] text{fill:#0B2450}.plano g[aria-pressed=true] path{stroke:#0B2450}
+.plano path{fill:none;stroke:#EAF2FF;stroke-width:3}.plano g:focus-visible{outline:none}.plano g:focus-visible rect.h{stroke:#FFE08A;stroke-width:9}
+.obra{display:grid;background:#0B2450}.obra figure{height:clamp(240px,52vw,400px);position:relative}.obra figure img{position:absolute;inset:0;opacity:0;transition:opacity .5s}.obra figure img.on{opacity:1}
+.obra div{padding:1.5rem;display:grid;gap:.9rem;justify-items:start;align-content:start}.obra h2{font-size:clamp(1.7rem,3vw,2.4rem)}.obra p{min-height:4.7em}
+.bt{min-height:54px;padding:.8rem 1.6rem;border-radius:6px;background:#FF9E45;color:#0B2450;font-weight:700}.bt:hover{background:#FFBC7F}
+.fases{background:#fff;color:#0B2450;padding-block:clamp(4rem,8vw,7rem);display:grid;gap:2.5rem}
+.fases ol{display:grid;gap:1.6rem}.fases li{display:grid;gap:.3rem;padding-top:1rem;border-top:6px solid #12449B}.fases h3{font-size:1.4rem;font-weight:700}
+.casa{display:grid;background:#FF9E45;color:#0B2450}.casa figure{min-height:320px}.casa div{padding-block:clamp(3rem,7vw,6rem);display:grid;gap:1.2rem;align-content:center;justify-items:start}.casa .bt{background:#0B2450;color:#fff}
+footer{padding-block:1.8rem;display:flex;flex-wrap:wrap;gap:.5rem 2.5rem}
+@media(min-width:900px){.mesa{grid-template-columns:1.35fr 1fr;column-gap:3rem}.mesa h1{grid-column:1/-1}.fases ol{grid-template-columns:1fr 1.4fr 2fr 1fr;gap:1rem}.casa{grid-template-columns:1.3fr 1fr}}
+</style>
+</head>
+<body data-id="contratista-plano" data-nombre="Remodelaciones Ejemplo">
+<main><section class="hero w"><header><span data-n></span><span data-t></span></header><div class="mesa"><h1>¿Qué cuarto quiere cambiar?</h1>
+<svg class="plano" id="plano" viewBox="0 0 720 500" role="group" aria-label="Plano de una casa"><g tabindex="0" role="button"><rect class="h" x="10" y="10" width="270" height="220"/><path d="M10 60h210v-50M60 10v50M130 10v50"/><text x="36" y="200">Cocina</text></g><g tabindex="0" role="button"><rect class="h" x="280" y="10" width="160" height="220"/><path d="M300 30h50v90h-50zM400 40h25v35h-25z"/><text x="306" y="200">Baño</text></g><g tabindex="0" role="button"><rect class="h" x="440" y="10" width="270" height="220"/><path d="M520 25h110v125H520zM520 60h110"/><text x="466" y="200">Cuarto</text></g><g tabindex="0" role="button"><rect class="h" x="10" y="230" width="430" height="260"/><path d="M50 270h180v55H50zM100 360h90v45h-90z"/><text x="36" y="460">Sala</text></g><g tabindex="0" role="button"><rect class="h" x="440" y="230" width="270" height="260"/><path d="M480 270h190v100H480zM480 320h190M575 270v100"/><text x="466" y="460">Exterior</text></g></svg>
+<div class="obra"><figure><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=900&q=72&auto=format&fit=crop" alt="Cocina blanca moderna"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=900&q=72&auto=format&fit=crop" alt="Baño con ducha de cristal"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=900&q=72&auto=format&fit=crop" alt="Dormitorio"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&q=72&auto=format&fit=crop" alt="Sala abierta con madera"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=72&auto=format&fit=crop" alt="Casa moderna iluminada de noche"></figure><div aria-live="polite"><h2 id="t"></h2><p id="p"></p><button class="bt" id="b" data-wa="">Pedir cotización</button></div></div></div></section>
+<section class="fases w"><h2>De la visita a la entrega</h2><ol><li><h3>Visita</h3><p>Medimos y escuchamos la idea.</p></li><li><h3>Propuesta</h3><p>Alcance, materiales, costo y fechas por escrito.</p></li><li><h3>Obra</h3><p>Le enviamos fotos del avance por WhatsApp y consultamos cualquier cambio antes de hacerlo.</p></li><li><h3>Entrega</h3><p>Revisamos juntos cada detalle.</p></li></ol></section>
+<section class="casa"><figure><img loading="lazy" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1300&q=72&auto=format&fit=crop" alt="Persona dibujando un plano sobre una mesa"></figure><div class="w"><h2>Tráiganos la idea como la tenga</h2><p>Una foto, un dibujo en papel o una captura de internet sirven para empezar. Trabajamos en <span data-c></span> y alrededores.</p><button class="bt" data-wa="Hola, quiero remodelar. Le envío una foto de la idea">Enviar mi idea</button></div></section></main>
+<footer class="w"><span data-n></span><span data-c></span><span>Lunes a viernes, 7:00 a. m. a 4:00 p. m.</span></footer>
+<script src="../assets/demo.js"></script>
+<script>
+const D=[['Cocina','Gabinetes, topes, plomería e iluminación, pensados según cómo cocina su familia.'],['Baño','Ducha, losas, ventilación y sellado para que la humedad no regrese.'],['Cuarto','Clósets, pisos, ventanas y pintura, con el menor polvo posible en el resto de la casa.'],['Sala','Abrir espacios, cambiar pisos y mejorar la luz natural.'],['Exterior','Terrazas, techos, fachadas y pintura resistente al sol y la lluvia.']];
+const G=$$('#plano g');elegir(G,g=>{const i=G.indexOf(g);$('#t').textContent=D[i][0];$('#p').textContent=D[i][1];$$('.obra img').forEach((m,j)=>m.classList.toggle('on',i===j));$('#b').dataset.wa=`Hola, quiero cotizar la remodelación de: ${D[i][0].toLowerCase()}`});
+G.forEach(g=>g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();g.dispatchEvent(new MouseEvent('click',{bubbles:true}))}}));
+</script>
+</body>
+</html>

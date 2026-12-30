@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kuantis, páginas web para negocios locales</title>
+<meta name="description" content="Diseños de página web para clínicas, estéticas, veterinarias y servicios del hogar. Véalos con el nombre de su negocio.">
+<meta name="theme-color" content="#1D3BE0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D3BE0'/%3E%3Cpath d='M10 7v18M22 7 11 16l11 9' stroke='white' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+body{--f:#1D3BE0;--t:#fff;font:400 1.0625rem/1.5 "Schibsted Grotesk",sans-serif;background:var(--f);color:var(--t);transition:background .5s,color .3s;min-height:100svh}
+.w{padding-inline:clamp(1.1rem,3.2vw,3.5rem)}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 2rem;padding-block:1.2rem}
+header strong{font-weight:800;font-size:1.35rem;letter-spacing:-.03em}h1{font-size:1.0625rem;font-weight:500}
+main{display:grid;gap:1.5rem;padding-bottom:2.5rem}
+.nichos{display:flex;gap:1.5rem;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*clamp(1.1rem,3.2vw,3.5rem));padding-inline:clamp(1.1rem,3.2vw,3.5rem);scroll-padding-inline:1.1rem}
+.nichos button{flex:none;min-height:52px;font-weight:800;font-size:1.65rem;line-height:1.1;letter-spacing:-.035em;opacity:.72;transition:opacity .2s,transform .5s cubic-bezier(.16,1,.3,1)}
+.nichos button:hover,.nichos button[aria-pressed=true]{opacity:1}
+.nichos button[aria-pressed=true]{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:.22em}
+.estilos{display:flex;flex-wrap:wrap;gap:.6rem}
+.estilos button,.disp button{min-height:46px;padding:.4rem 1.15rem;border:1.5px solid var(--t);border-radius:99px;font-weight:700}
+.estilos button[aria-pressed=true],.disp button[aria-pressed=true]{background:var(--t);color:var(--f)}
+#desc{font-size:1.2rem;max-width:36ch;margin-top:1rem;min-height:3em}
+.ficha{display:grid;gap:1.25rem;align-content:start}
+.marca{display:grid;gap:.75rem;max-width:26rem}
+.marca label{display:grid;gap:.3rem;font-weight:700}
+.marca input{min-height:50px;width:100%;padding:.5rem .9rem;border:0;border-radius:10px;background:#fff;color:#1c1c28;font-weight:500}
+.marca input::placeholder{color:#62626f;opacity:1}
+.acc{display:flex;flex-wrap:wrap;gap:.6rem 1.25rem;align-items:center}
+.abrir{display:inline-flex;align-items:center;min-height:54px;padding:.6rem 1.6rem;border-radius:99px;background:var(--t);color:var(--f);font-weight:700;text-decoration:none;font-size:1.1rem}
+.copia{min-height:48px;font-weight:700;text-decoration:underline;text-underline-offset:.25em}
+.esc{min-width:0;display:grid;gap:.9rem;align-content:start}
+.disp{display:none;gap:.6rem;justify-content:flex-end}
+.marco{position:relative;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 24px 60px rgb(0 0 20/.28)}
+.marco iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0;display:none;background:#fff}
+#cap{display:block}#cap img{height:auto;aspect-ratio:390/780}
+@media(min-width:1000px){
+ main{grid-template-columns:minmax(19rem,25rem) 1fr;gap:0 3.5rem;align-items:start}
+ .nichos{display:grid;gap:0;margin:0;padding:0;overflow:visible;justify-items:start}
+ .nichos button{min-height:44px;font-size:clamp(1.6rem,2.35vw,2.3rem);text-align:left}
+ .nichos button[aria-pressed=true]{text-decoration:none;transform:translateX(.5rem);opacity:1}
+ .nichos button:not([aria-pressed=true]):not(:hover){opacity:.72}
+ .ficha{grid-column:1;padding-top:1.5rem}.esc{grid-column:2;grid-row:1/3;position:sticky;top:1rem}
+ .disp{display:flex}.marco{height:calc(100svh - 9rem);min-height:480px}.marco.cel{width:calc((100svh - 9rem)*.5);min-width:240px;margin-inline:auto;border-radius:30px;border:8px solid #15151f}
+ .marco iframe{display:block}#cap{display:none}
+}
+@media(max-width:999px){.ficha{order:2}.esc{order:3}.marco{max-width:26rem;width:100%;margin-inline:auto}}
+</style>
+</head>
+<body>
+<header class="w"><strong>Kuantis</strong><h1>Páginas web para negocios locales. Escoja su negocio y véalo con su nombre.</h1></header>
+<main class="w">
+<nav class="nichos" id="nichos" aria-label="Tipo de negocio"></nav>
+<section class="ficha" aria-label="Diseño elegido">
+<div><div class="estilos" id="estilos" role="group" aria-label="Estilos"></div><p id="desc" aria-live="polite"></p></div>
+<form class="marca" id="marca"><label>Nombre de su negocio<input id="n" maxlength="60" autocomplete="organization" placeholder="Clínica Sonrisa"></label><label>Ciudad<input id="c" maxlength="40" autocomplete="address-level2" placeholder="San Juan"></label></form>
+<div class="acc"><a class="abrir" id="abrir">Abrir este diseño</a><button class="copia" id="copiar">Copiar enlace</button></div>
+</section>
+<section class="esc" aria-label="Vista previa"><div class="disp" id="disp" role="group" aria-label="Tamaño de la vista"><button aria-pressed="true">Computador</button><button>Celular</button></div>
+<div class="marco" id="marco"><iframe id="vista" title="Vista previa del diseño"></iframe><a id="cap"><img id="img" width="390" height="780" alt=""></a></div></section>
+</main>
+<div class="aviso" id="aviso" role="status"></div>
+<script src="assets/catalogo.js"></script>
+<script>
+// Enlace: #ver=<id>&n=Nombre&c=Ciudad&t=Telefono
+const $ = s => document.querySelector(s), ancho = matchMedia('(min-width:1000px)');
+let estilo, celular = false;
+const p = () => new URLSearchParams(location.hash.slice(1));
+const todos = CATALOGO.flatMap(g => g.estilos.map(e => ({ ...e, grupo: g })));
+const boton = (texto, activo, alTocar) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = texto; b.setAttribute('aria-pressed', activo); b.onclick = alTocar; return b; };
+function datos() { const q = new URLSearchParams(); for (const k of ['n', 'c']) { const v = $('#' + k).value.trim(); if (v) q.set(k, v); } const t = p().get('t'); if (t) q.set('t', t); return q; }
+function ruta() { const q = datos().toString(); return `disenos/${estilo.id}.html${q ? '#' + q : ''}`; }
+function medir() {
+  if (!ancho.matches) return;
+  const m = $('#marco'), f = $('#vista'), w = celular ? 390 : 1280, k = m.clientWidth / w;
+  f.style.width = w + 'px'; f.style.height = m.clientHeight / k + 'px'; f.style.transform = `scale(${k})`;
+}
+function enlazar() { $('#abrir').href = $('#cap').href = ruta(); const q = datos(); q.set('ver', estilo.id); history.replaceState(null, '', '#' + q); }
+function cargar() { if (ancho.matches) { const f = $('#vista'), u = new URL(ruta(), location.href).href; if (f.dataset.id !== estilo.id) { f.dataset.id = estilo.id; f.contentWindow.location.replace(u); } else f.contentWindow.location.hash = datos().toString(); } }
+function ver(id) {
+  estilo = todos.find(e => e.id === id) || todos[0];
+  const s = document.body.style; s.setProperty('--f', estilo.fondo); s.setProperty('--t', estilo.tinta);
+  $('meta[name=theme-color]').content = estilo.fondo;
+  document.querySelectorAll('#nichos button').forEach((b, i) => b.setAttribute('aria-pressed', CATALOGO[i] === estilo.grupo));
+  $('#estilos').replaceChildren(...estilo.grupo.estilos.map(e => boton(e.nombre, e.id === estilo.id, () => { ver(e.id); $('#estilos [aria-pressed=true]').focus(); })));
+  $('#desc').textContent = estilo.texto;
+  $('#img').src = `capturas/${estilo.id}.jpg`; $('#img').alt = `Diseño ${estilo.nombre} en un celular. Toque para abrirlo.`;
+  enlazar(); cargar();
+}
+$('#nichos').append(...CATALOGO.map(g => boton(g.titulo, false, e => { ver(g.estilos[0].id); if (!ancho.matches) e.target.scrollIntoView({ inline: 'start', block: 'nearest', behavior: 'smooth' }); })));
+const [bc, bm] = $('#disp').children, disp = v => { celular = v; bc.setAttribute('aria-pressed', !v); bm.setAttribute('aria-pressed', v); $('#marco').classList.toggle('cel', v); medir(); };
+bc.onclick = () => disp(false); bm.onclick = () => disp(true);
+let espera; $('#marca').oninput = () => { enlazar(); clearTimeout(espera); espera = setTimeout(cargar, 250); };
+$('#marca').onsubmit = e => e.preventDefault();
+let reloj; const avisar = t => { const a = $('#aviso'); a.textContent = t; a.classList.add('ver'); clearTimeout(reloj); reloj = setTimeout(() => a.classList.remove('ver'), 4000); };
+$('#copiar').onclick = async () => { const u = new URL(ruta(), location.href).href; try { await navigator.clipboard.writeText(u); avisar('Enlace copiado. Ya puede pegarlo en WhatsApp.'); } catch { avisar('No se pudo copiar. Abra el diseño y copie la dirección.'); } };
+function leer() { const q = p(); $('#n').value = q.get('n') || ''; $('#c').value = q.get('c') || ''; ver(q.get('ver')); }
+addEventListener('hashchange', leer); ancho.onchange = () => { medir(); cargar(); };
+new ResizeObserver(medir).observe($('#marco')); leer(); medir();
+document.fonts.ready.then(() => { const n = $('#nichos'), b = $('#nichos [aria-pressed=true]'); n.scrollLeft += b.getBoundingClientRect().left - 18; });
+</script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0F3A2E">
+<title>Spa y estética, diseño de muestra</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D3BE0'/%3E%3Cpath d='M10 7v18M22 7 11 16l11 9' stroke='white' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/base.css">
+<style>
+body{font:400 1.0625rem/1.6 "Hanken Grotesk",sans-serif;background:#0F3A2E;color:#E7DBFB}
+h1,h2,.lista button{font-family:Syne,sans-serif;font-weight:700;letter-spacing:-.03em;line-height:1}
+.w{padding-inline:clamp(1.1rem,4vw,4rem)}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.25rem}header span{font:700 1.2rem Syne}
+.menu{display:grid;gap:1.5rem;padding-block:.5rem clamp(3rem,6vw,5rem)}
+h1{font-size:clamp(1.5rem,2.6vw,2.1rem);max-width:22ch;line-height:1.15;letter-spacing:-.02em}
+.lista li{border-top:1px solid #3F7060}.lista li:last-child{border-bottom:1px solid #3F7060}
+.lista button{width:100%;text-align:left;padding:.28em 0;font-size:clamp(2rem,5.9vw,5.2rem);color:#8FB5A5;transition:color .25s,transform .5s cubic-bezier(.16,1,.3,1)}
+.lista button:hover{color:#E7DBFB}.lista button[aria-pressed=true]{color:#D3B8FF;transform:translateX(.18em)}
+.marco{position:relative;height:clamp(300px,70vw,420px);border-radius:200px 200px 12px 12px;overflow:hidden;background:#1B5040}
+.marco img{position:absolute;inset:0;opacity:0;transform:scale(1.06);transition:opacity .5s,transform .9s cubic-bezier(.16,1,.3,1)}.marco img.on{opacity:1;transform:none}
+.det{display:grid;gap:1.1rem;justify-items:start;align-content:start}.det p{min-height:5em;max-width:42ch;font-size:1.1rem}
+.bt{min-height:52px;padding:.85rem 1.7rem;border-radius:99px;background:#D3B8FF;color:#0F3A2E;font-weight:600}.bt:hover{background:#F0E6FF}
+.rit{background:#D3B8FF;color:#0C3026;display:grid;gap:2rem;padding-block:clamp(4rem,9vw,8rem)}
+h2{font-size:clamp(2.1rem,5.4vw,4.6rem)}.rit p{max-width:52ch;font-size:1.15rem}
+.dat{display:grid;gap:1.4rem;padding-block:clamp(3rem,6vw,5rem)}.dat dt{color:#A9CDBE}.dat dd{font:500 1.35rem/1.3 Syne}
+@media(min-width:900px){.menu{grid-template-columns:1.7fr 1fr;column-gap:4rem}h1{grid-column:1/-1}.lado{display:grid;gap:1.75rem;align-content:start}.marco{height:clamp(320px,34vw,480px)}.rit{grid-template-columns:1.2fr 1fr;align-items:end}.dat{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body data-id="estetica-jardin" data-nombre="Spa Estético Ejemplo">
+<header class="w"><span data-n></span><a href="#visita">Horario</a></header>
+<main><section class="menu w"><h1>Una hora sin teléfono, en <span data-c></span>. Escoja por dónde empezar.</h1><ul class="lista" id="lista"><li><button>Facial</button></li><li><button>Masaje</button></li><li><button>Cejas y pestañas</button></li><li><button>Ritual completo</button></li></ul>
+<div class="lado"><div class="marco"><img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=900&q=72&auto=format&fit=crop" alt="Mascarilla facial"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=900&q=72&auto=format&fit=crop" alt="Masaje con aceite"><img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=900&q=72&auto=format&fit=crop" alt="Tratamiento en cabina"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=900&q=72&auto=format&fit=crop" alt="Toalla, vela y tulipanes"></div><div class="det"><p id="txt" aria-live="polite"></p><button class="bt" id="res" data-wa="">Reservar</button></div></div></section>
+<section class="rit w"><h2>Llegue diez minutos antes</h2><p>Le recibimos con una bebida, conversamos sobre alergias y presión, y comenzamos a tiempo. Si va a llegar tarde, escríbanos y buscamos cómo acomodarle.</p></section>
+<dl class="dat w" id="visita"><div><dt>Horario</dt><dd>Martes a domingo, 10:00 a. m. a 7:00 p. m.</dd></div><div><dt>Teléfono</dt><dd data-t></dd></div><div><dt>Ciudad</dt><dd data-c></dd></div></dl></main>
+<script src="../assets/demo.js"></script>
+<script>
+const X=['Limpieza, mascarilla e hidratación según su tipo de piel. Dura 60 minutos.','Relajante o de tejido profundo, con la presión que usted pida. Dura 60 o 90 minutos.','Diseño según la forma de su rostro, con prueba de sensibilidad antes de comenzar.','Facial, masaje y descanso en cabina. Dura dos horas y media; también para dos personas.'];
+const bs=$$('#lista button');elegir(bs,b=>{const i=bs.indexOf(b);$$('.marco img').forEach((m,j)=>m.classList.toggle('on',i===j));$('#txt').textContent=X[i];$('#res').textContent='Reservar '+b.textContent.toLowerCase();$('#res').dataset.wa=`Hola, quiero reservar: ${b.textContent.toLowerCase()}`});
+</script>
+</body>
+</html>

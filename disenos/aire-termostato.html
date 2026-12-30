@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#E4572E">
+<title>Aire acondicionado, diseño de muestra</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D3BE0'/%3E%3Cpath d='M10 7v18M22 7 11 16l11 9' stroke='white' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/base.css">
+<style>
+@property --k{syntax:"<percentage>";inherits:true;initial-value:85%}
+body{--k:85%;font:400 1.0625rem/1.55 Outfit,sans-serif;background:#fff;color:#0C2233}
+.w{padding-inline:clamp(1.1rem,5vw,5rem)}
+.hero{background:color-mix(in oklab,#FF7A3D var(--k),#8FE0FF);display:grid;min-height:min(100svh,900px);grid-template-rows:auto 1fr auto;transition:--k .3s}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.2rem;font-weight:600}
+.num{display:grid;align-content:center;gap:.5rem;padding-block:1rem}
+h1{font-weight:600;font-size:clamp(2rem,4.8vw,3.9rem);line-height:1.02;letter-spacing:-.025em;max-width:17ch;min-height:2.1em}
+output{font-weight:300;font-size:clamp(9rem,31vw,25rem);line-height:.82;letter-spacing:-.04em;font-variant-numeric:tabular-nums;margin-left:-.04em}
+.ctl{padding-bottom:2rem;display:grid;gap:1.25rem}
+.ctl label{font-weight:500;font-size:1.1rem}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:56px;background:none;cursor:grab}
+input[type=range]::-webkit-slider-runnable-track{height:14px;border-radius:9px;background:#0C2233}
+input[type=range]::-moz-range-track{height:14px;border-radius:9px;background:#0C2233}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:52px;height:52px;margin-top:-19px;border-radius:50%;background:#fff;border:14px solid #0C2233}
+input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#fff;border:14px solid #0C2233}
+.fila{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem}.fila p{max-width:46ch;font-size:1.1rem;min-height:3.1em}
+.bt{min-height:56px;padding:.85rem 1.8rem;border-radius:99px;background:#0C2233;color:#fff;font-weight:600;font-size:1.08rem}.bt:hover{background:#1C4461}
+h2{font-weight:600;font-size:clamp(2rem,4.8vw,3.8rem);line-height:1.02;letter-spacing:-.025em}
+.sin{padding-block:clamp(4rem,9vw,8rem);display:grid;gap:2rem}.sin table{width:100%;border-collapse:collapse;font-size:1.1rem}.sin th{text-align:left;font-weight:600;padding:1.1rem 1rem 1.1rem 0;vertical-align:top;width:44%}.sin td{padding:1.1rem 0}.sin tr{border-top:1px solid #A9BECB}
+.man{background:#0C2233;color:#DFF5FF;padding-block:clamp(4rem,8vw,7rem);display:grid;gap:2rem}.man ol{display:grid;gap:0}.man li{padding:1.1rem 0;border-top:1px solid #35566C;display:grid;gap:.2rem}.man b{font-weight:600;font-size:1.25rem;color:#8FE0FF}
+footer{padding-block:2rem;display:flex;flex-wrap:wrap;gap:.5rem 2.5rem;font-weight:500}
+@media(min-width:900px){.num{grid-template-columns:auto 1fr;align-items:end;column-gap:4rem}output{order:-1}h1{padding-bottom:.6em}.sin,.man{grid-template-columns:1fr 1.5fr}}
+</style>
+</head>
+<body data-id="aire-termostato" data-nombre="Aire Acondicionado Ejemplo">
+<main><section class="hero w"><header><span data-n></span><span data-t></span></header><div class="num"><h1 id="f"></h1><output id="o" for="r"></output></div><div class="ctl"><label for="r">Baje la temperatura</label><input type="range" id="r" min="64" max="96" value="91"><div class="fila"><p id="s" aria-live="polite"></p><button class="bt" id="b" data-wa="">Pedir servicio</button></div></div></section>
+<section class="sin w"><h2>¿Qué le pasa a su aire?</h2><table><tbody><tr><th scope="row">Enfría poco</th><td>Puede ser filtro sucio, falta de refrigerante o un equipo pequeño para el cuarto.</td></tr><tr><th scope="row">Gotea adentro</th><td>Casi siempre es el desagüe tapado. Apáguelo para no dañar la pared.</td></tr><tr><th scope="row">Hace ruido</th><td>Una pieza suelta o un motor gastado. Mejor revisarlo temprano.</td></tr><tr><th scope="row">Subió la factura</th><td>Un equipo sucio trabaja más tiempo para enfriar lo mismo.</td></tr></tbody></table></section>
+<section class="man w"><h2>Mantenimiento que se nota</h2><ol><li><b>Limpieza</b>Filtros, serpentín, turbina y desagüe.</li><li><b>Medición</b>Presión, consumo y temperatura de salida.</li><li><b>Reporte</b>Fotos por WhatsApp de lo que encontramos y lo que recomendamos.</li></ol></section></main>
+<footer class="w"><span data-n></span><span>Servicio en <span data-c></span> y pueblos cercanos</span><span>Lunes a sábado, 8:00 a. m. a 5:00 p. m.</span></footer>
+<script src="../assets/demo.js"></script>
+<script>
+const r=$('#r'),N=[[88,'Así se siente su casa sin aire','Instalamos equipos según el tamaño y el sol que recibe cada cuarto.','instalar un aire'],[80,'Todavía hace calor','Si su equipo no baja de aquí, probablemente necesita servicio.','una revisión, mi aire enfría poco'],[73,'Ahora sí se puede descansar','Con mantenimiento, su equipo llega aquí sin trabajar de más.','un mantenimiento'],[0,'Fresco como usted quería','Para negocios y cuartos de equipos que necesitan frío constante.','una cotización para mi negocio']];
+const t=()=>{const v=+r.value,n=N.find(x=>v>=x[0]);document.body.style.setProperty('--k',Math.round((v-64)/32*100)+'%');$('#o').textContent=v+'°';r.setAttribute('aria-valuetext',v+' grados Fahrenheit');if($('#f').textContent!==n[1]){$('#f').textContent=n[1];$('#s').textContent=n[2];$('#b').dataset.wa='Hola, necesito '+n[3]}};
+r.addEventListener('input',t);t();
+</script>
+</body>
+</html>

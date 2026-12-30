@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1D3BE0">
+<title>Clínica dental, diseño de muestra</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D3BE0'/%3E%3Cpath d='M10 7v18M22 7 11 16l11 9' stroke='white' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap">
+<link rel="stylesheet" href="../assets/base.css">
+<style>
+body{font:400 1.0625rem/1.55 "Bricolage Grotesque",sans-serif;background:#E6EFFB;color:#0B1B4D}
+.w{padding-inline:clamp(1.1rem,5vw,5rem)}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.1rem;font-weight:600}
+header a{text-decoration:none;padding:.6rem 0}
+h1{font-size:clamp(2.7rem,7.6vw,6rem);line-height:.95;letter-spacing:-.035em;font-weight:800;max-width:11ch}
+h2{font-size:clamp(2rem,4.4vw,3.4rem);line-height:1.02;letter-spacing:-.03em;font-weight:800}
+.hero{display:grid;gap:2rem;padding-block:clamp(1rem,3vw,2.5rem) 0}
+.hero p{max-width:36ch;font-size:1.2rem}
+.agenda{background:#1D3BE0;color:#fff;border-radius:28px 28px 0 0;padding:clamp(1.25rem,3.5vw,3rem);display:grid;gap:1.75rem}
+legend{font-weight:600;font-size:1.15rem;margin-bottom:.75rem}
+.op{display:flex;flex-wrap:wrap;gap:.6rem}
+.op button{min-height:48px;padding:.6rem 1.15rem;border-radius:12px;background:#3450EC;transition:background .2s,color .2s,transform .2s}
+.op button:hover{background:#4C66F5}.op button:active{transform:scale(.97)}
+.op button[aria-pressed=true]{background:#FFD35C;color:#0B1B4D;font-weight:600}
+.op button:disabled{background:none;color:#B9C4FF;text-decoration:line-through;cursor:not-allowed}
+.dia{display:grid;text-align:left;line-height:1.2}.dia b{font-size:1.6rem;font-weight:800}
+.fin{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.25rem;border-top:1px solid #6A80F8;padding-top:1.5rem}
+.fin p{font-size:clamp(1.25rem,2.4vw,1.75rem);font-weight:600;line-height:1.25;max-width:26ch}
+.ir{min-height:56px;padding:.8rem 1.8rem;border-radius:14px;background:#fff;color:#1D3BE0;font-weight:800;font-size:1.1rem}
+.ir:hover{background:#FFD35C;color:#0B1B4D}
+.foto{height:clamp(280px,48vw,620px)}
+.serv{padding-block:clamp(4rem,9vw,8rem);display:grid;gap:2.5rem}
+.serv li{display:grid;gap:.3rem;padding-block:1.4rem;border-top:2px solid #0B1B4D}
+.serv h3{font-size:1.5rem;font-weight:800;letter-spacing:-.02em}
+.visita{background:#0B1B4D;color:#fff;padding-block:clamp(3.5rem,8vw,7rem);display:grid;gap:2rem}
+.visita dl{display:grid;gap:1.2rem}.visita dt{color:#A9BAFF}.visita dd{font-size:1.35rem;font-weight:600}
+@media(min-width:900px){.hero{grid-template-columns:1.5fr 1fr;align-items:end}.agenda{grid-column:1/-1;grid-template-columns:1fr 1.3fr 1.2fr}.fin{grid-column:1/-1}.serv,.visita{grid-template-columns:1fr 1.4fr}.serv li{grid-template-columns:1fr 1.4fr}.visita dl{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body data-id="dental-agenda" data-nombre="Clínica Dental Ejemplo">
+<header class="w"><span data-n></span><a href="#visita">Cómo llegar</a></header>
+<main>
+<section class="hero w"><h1>Su próxima cita, en un minuto</h1><p>Escoja el motivo, el día y la hora. Le confirmamos por WhatsApp desde nuestra clínica en <span data-c></span>.</p>
+<div class="agenda">
+<fieldset><legend>¿Qué necesita?</legend><div class="op" id="motivo"><button data-min="40">Limpieza</button><button data-min="30">Tengo dolor</button><button data-min="30">Primera visita</button><button data-min="60">Blanqueamiento</button><button data-min="45">Ortodoncia</button></div></fieldset>
+<fieldset><legend>¿Qué día?</legend><div class="op" id="dias"></div></fieldset>
+<fieldset><legend>¿A qué hora?</legend><div class="op" id="horas"></div></fieldset>
+<div class="fin"><p id="resumen" aria-live="polite"></p><button class="ir" id="pedir" data-wa="">Pedir esta cita</button></div>
+</div></section>
+<div class="foto"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1800&q=72&auto=format&fit=crop" alt="Consultorio dental luminoso con sillón y ventanal"></div>
+<section class="serv w"><h2>Lo que atendemos</h2><ul>
+<li><h3>Prevención</h3><p>Limpiezas, revisiones y sellantes para niños y adultos.</p></li>
+<li><h3>Dolor y urgencias</h3><p>Caries, dientes partidos e infecciones. Escriba y le decimos cuándo venir.</p></li>
+<li><h3>Ortodoncia</h3><p>Brackets y alineadores, con un plan por escrito antes de comenzar.</p></li>
+<li><h3>Estética dental</h3><p>Blanqueamiento, resinas y carillas.</p></li></ul></section>
+<section class="visita w" id="visita"><h2>Venga a vernos</h2><dl><div><dt>Ciudad</dt><dd data-c></dd></div><div><dt>Teléfono</dt><dd data-t></dd></div><div><dt>Lunes a viernes</dt><dd>8:00 a. m. a 5:00 p. m.</dd></div><div><dt>Sábados</dt><dd>8:00 a. m. a 12:00 m.</dd></div></dl></section>
+</main>
+<script src="../assets/demo.js"></script>
+<script>
+const sel={}, H=['8:00 a. m.','9:30 a. m.','11:00 a. m.','1:30 p. m.','3:00 p. m.','4:15 p. m.'];
+const pinta=()=>{ if(!sel.m||!sel.d||!sel.h) return;
+  $('#resumen').textContent=`${sel.m.textContent}, ${sel.d.dataset.largo} a las ${sel.h.textContent} (unos ${sel.m.dataset.min} minutos)`;
+  $('#pedir').dataset.wa=`Hola, quiero una cita el ${sel.d.dataset.largo} a las ${sel.h.textContent}. Motivo: ${sel.m.textContent.toLowerCase()}`; };
+const d=new Date(); let n=0;
+while(n<5){ d.setDate(d.getDate()+1); if(d.getDay()===0) continue;
+  const b=document.createElement('button'); b.className='dia'; b.dataset.i=n++; b.dataset.largo=d.toLocaleDateString('es',{weekday:'long',day:'numeric',month:'long'});
+  b.append(d.toLocaleDateString('es',{weekday:'short'})); const x=document.createElement('b'); x.textContent=d.getDate(); b.append(x); $('#dias').append(b); }
+function horas(i){ $('#horas').replaceChildren(...H.map((h,j)=>{const b=document.createElement('button'); b.textContent=h; b.disabled=(j*2+i*3)%5===1; return b;}));
+  elegir($$('#horas button').filter(b=>!b.disabled),b=>{sel.h=b;pinta()}); }
+elegir($$('#motivo button'),b=>{sel.m=b;pinta()});
+elegir($$('#dias button'),b=>{sel.d=b;horas(+b.dataset.i);pinta()});
+</script>
+</body>
+</html>

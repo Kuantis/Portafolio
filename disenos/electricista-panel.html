@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#22242E">
+<title>Electricista, diseño de muestra</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D3BE0'/%3E%3Cpath d='M10 7v18M22 7 11 16l11 9' stroke='white' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="../assets/base.css">
+<style>
+body{--luz:0;font:400 1.0625rem/1.55 Saira,sans-serif;background:#2A2D3A;color:#F2F3F8}
+.w{padding-inline:clamp(1.1rem,5vw,5rem)}
+.hero{position:relative;isolation:isolate;display:grid;gap:1.5rem;padding-block:0 3rem;overflow:hidden}
+.hero::before,.hero>img{content:"";position:absolute;inset:0;z-index:-2}.hero>img{object-position:60% 30%;filter:brightness(.42) saturate(.6)}
+.hero>img.luz{z-index:-1;filter:brightness(.72) saturate(1.1) sepia(.18);opacity:var(--luz);transition:opacity .4s}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.1rem;font-weight:600}
+h1,h2{font-stretch:75%;font-weight:750;line-height:.95;letter-spacing:-.01em}h1{font-size:clamp(3.2rem,9vw,6rem);max-width:11ch}h2{font-size:clamp(2.3rem,5.4vw,4.2rem)}
+.hero p{max-width:34ch;font-size:1.2rem}
+.panel{background:#C9CCD6;color:#1B1D27;border-radius:10px;padding:clamp(1rem,2vw,1.6rem);display:grid;gap:.5rem}
+.panel button{display:grid;grid-template-columns:1fr 84px;align-items:center;gap:1rem;min-height:60px;padding:.4rem .5rem .4rem 1rem;text-align:left;background:#E5E7ED;border-radius:6px;font-weight:600;font-size:1.12rem}
+.panel button:hover{background:#F2F3F7}
+.panel i{height:42px;border-radius:5px;background:#1B1D27;position:relative;overflow:hidden}.panel i::before{content:"";position:absolute;inset:5px 50% 5px 5px;border-radius:3px;background:#6A6F82;transition:transform .22s cubic-bezier(.3,1.6,.5,1),background .2s}
+.panel [aria-pressed=true] i::before{transform:translateX(calc(100% + 0px));background:#FFC21A}
+.lum{min-height:1.6em;font-weight:500;padding:.3rem .5rem 0}
+.bt{min-height:56px;padding:.8rem 1.8rem;border-radius:6px;background:#FFC21A;color:#1B1D27;font-weight:700;font-size:1.1rem}.bt:hover{background:#FFD65E}
+.seg{background:#FFC21A;color:#1B1D27;padding-block:clamp(4rem,8vw,7rem);display:grid;gap:2rem}.seg li{padding:1rem 0;border-top:2px solid #1B1D27;font-size:1.2rem;font-weight:500}
+.co{padding-block:clamp(4rem,8vw,7rem);display:grid;gap:2rem}.co p{max-width:56ch;font-size:1.15rem}
+footer{border-top:1px solid #555A70;padding-block:1.8rem;display:flex;flex-wrap:wrap;gap:.5rem 2.5rem}
+@media(min-width:900px){.hero{grid-template-columns:1.15fr 1fr;align-items:center;min-height:min(100svh,860px);grid-template-rows:auto 1fr;column-gap:4rem}header{grid-column:1/-1}.seg,.co{grid-template-columns:1fr 1.4fr}}
+</style>
+</head>
+<body data-id="electricista-panel" data-nombre="Electricista Ejemplo">
+<main><section class="hero w"><img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1700&q=72&auto=format&fit=crop" alt=""><img class="luz" src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1700&q=72&auto=format&fit=crop" alt="Electricista con casco trabajando en una caja eléctrica"><header><span data-n></span><span data-t></span></header><div style="display:grid;gap:1.3rem;justify-items:start"><h1>Encienda lo que necesita</h1><p>Active los servicios que le hacen falta en <span data-c></span> y envíenos la lista.</p><button class="bt" id="b" data-wa="">Enviar mi lista</button></div>
+<div class="panel" id="panel" role="group" aria-label="Servicios"><button aria-pressed="true"><span>Se va la luz a ratos</span><i></i></button><button aria-pressed="false"><span>Enchufes nuevos</span><i></i></button><button aria-pressed="false"><span>Lámparas y abanicos</span><i></i></button><button aria-pressed="false"><span>Cambio de panel</span><i></i></button><button aria-pressed="false"><span>Cargador para auto eléctrico</span><i></i></button><p class="lum" id="l" aria-live="polite"></p></div></section>
+<section class="seg w"><h2>Señales para no esperar</h2><ul><li>Un enchufe caliente, manchado o que huele a quemado.</li><li>El mismo interruptor se dispara una y otra vez.</li><li>Las luces bajan cuando prende un equipo.</li><li>Siente corriente al tocar un aparato.</li></ul></section>
+<section class="co w"><h2>Precio antes de empezar</h2><p>Revisamos, le explicamos qué encontramos y le damos el costo por escrito. Al terminar probamos cada punto frente a usted y dejamos el área limpia.</p></section></main>
+<footer class="w"><span data-n></span><span data-c></span><span>Lunes a sábado, 8:00 a. m. a 5:00 p. m.</span></footer>
+<script src="../assets/demo.js"></script>
+<script>
+const B=$$('#panel button');const u=()=>{const s=B.filter(b=>b.getAttribute('aria-pressed')==='true').map(b=>b.textContent.trim());document.body.style.setProperty('--luz',s.length/B.length);$('#l').textContent=s.length===0?'Todo apagado. Active al menos un servicio.':s.length===1?'1 servicio en su lista':s.length+' servicios en su lista';$('#b').dataset.wa=s.length?'Hola, necesito: '+s.join(', ').toLowerCase():'Hola, necesito un electricista'};
+B.forEach(b=>b.addEventListener('click',()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');u()}));u();
+</script>
+</body>
+</html>

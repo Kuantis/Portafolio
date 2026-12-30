@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#D7263D">
+<title>Plomería, diseño de muestra</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D3BE0'/%3E%3Cpath d='M10 7v18M22 7 11 16l11 9' stroke='white' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="../assets/base.css">
+<style>
+body{font:400 1.0625rem/1.55 Rubik,sans-serif;background:#fff;color:#14213D}
+.w{padding-inline:clamp(1.1rem,5vw,5rem)}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1rem;font-weight:700}
+h1,h2{font-weight:900;line-height:.95;letter-spacing:-.035em}h1{font-size:clamp(2.8rem,8vw,6rem)}h2{font-size:clamp(2rem,4.8vw,3.8rem)}
+.hero{display:grid}.hero figure{height:clamp(260px,56vw,620px)}.hero div{padding-block:1.5rem 2.5rem;display:grid;gap:1.3rem;align-content:center;justify-items:start}.hero p{font-size:1.2rem;max-width:34ch}
+.bt{min-height:56px;padding:.85rem 1.7rem;border-radius:8px;background:#D7263D;color:#fff;font-weight:700;font-size:1.1rem}.bt:hover{background:#A91529}
+.tubo{height:34px;background:linear-gradient(#0E5AA7,#2F8DE4 35%,#0E5AA7);position:relative;overflow:hidden}
+.tubo::after{content:"";position:absolute;inset:12px auto 12px 0;width:22%;border-radius:9px;background:#BFE1FF;animation:agua 4s linear infinite}
+@keyframes agua{from{transform:translateX(-100%)}to{transform:translateX(560%)}}
+.tri{background:#E5F1FC;padding-block:clamp(3rem,7vw,6rem);display:grid;gap:2rem}
+.op{display:grid;gap:.6rem;margin-top:1.5rem}.op button{min-height:58px;padding:.7rem 1.2rem;text-align:left;border-radius:8px;background:#fff;font-weight:500;font-size:1.1rem;transition:background .2s,color .2s}.op button:hover{background:#CBE4FA}.op button[aria-pressed=true]{background:#0E4C8C;color:#fff}
+.que{background:#fff;border-radius:16px;padding:clamp(1.4rem,3vw,2.6rem);display:grid;gap:1.2rem;align-content:start;justify-items:start}
+.que strong{display:inline-block;padding:.45rem .9rem;border-radius:6px;background:#FFE1A8;font-weight:700}.que strong.ya{background:#D7263D;color:#fff}
+.que ol{list-style:decimal;padding-left:1.4rem;display:grid;gap:.7rem;font-size:1.12rem}.que li::marker{font-weight:900;color:#0E4C8C}
+.tra{padding-block:clamp(3.5rem,8vw,7rem);display:grid;gap:2.5rem}.tra ul{columns:2 16rem;column-gap:3rem;font-size:clamp(1.25rem,2.4vw,1.7rem);font-weight:700;line-height:1.25}.tra li{break-inside:avoid;padding-block:.5rem}
+.fin{background:#14213D;color:#fff;padding-block:clamp(3rem,6vw,5rem);display:grid;gap:1.4rem;justify-items:start}.fin .tel{font-size:clamp(2.2rem,8vw,6rem);font-weight:900;letter-spacing:-.03em;line-height:1}
+@media(min-width:900px){.hero{grid-template-columns:1.1fr 1fr}.tri{grid-template-columns:1fr 1.15fr;gap:4rem}.tra{grid-template-columns:1fr 1.7fr}}
+</style>
+</head>
+<body data-id="plomero-tuberia" data-nombre="Plomería Ejemplo">
+<header class="w"><span data-n></span><span data-t></span></header>
+<main><section class="hero"><div class="w"><h1>El agua no espera</h1><p>Destapes, fugas e instalaciones en <span data-c></span>. Cuéntenos qué pasó y le decimos qué hacer mientras llegamos.</p><button class="bt" data-wa="Hola, necesito un plomero. Le envío una foto del problema">Enviar foto del problema</button></div><figure><img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=1300&q=72&auto=format&fit=crop" alt="Tuberías de metal sobre una pared de ladrillo"></figure></section>
+<div class="tubo" aria-hidden="true"></div>
+<section class="tri w"><div><h2>¿Qué está pasando?</h2><div class="op" id="op"><button>Se rompió un tubo</button><button>El inodoro se desborda</button><button>Desagüe tapado</button><button>Gotea un grifo</button><button>No sale agua caliente</button></div></div><div class="que" aria-live="polite"><strong id="u"></strong><h2 style="font-size:clamp(1.6rem,3vw,2.4rem)">Haga esto ahora</h2><ol id="p"></ol><button class="bt" id="b" data-wa="">Pedir plomero</button></div></section>
+<section class="tra w"><h2>También hacemos</h2><ul><li>Instalación de baños</li><li>Calentadores de agua</li><li>Cisternas y bombas</li><li>Cambio de tuberías</li><li>Fregaderos y grifos</li><li>Detección de fugas</li></ul></section>
+<section class="fin w"><h2>Llame directo</h2><p class="tel" data-t></p><p>Lunes a sábado, 7:00 a. m. a 6:00 p. m.</p></section></main>
+<script src="../assets/demo.js"></script>
+<script>
+const P={'Se rompió un tubo':[1,'Atención inmediata',['Cierre la llave de paso principal.','Abra un grifo para vaciar la tubería.','Si hay agua cerca de enchufes, no los toque y aléjese.']],'El inodoro se desborda':[1,'Atención inmediata',['Cierre la llave que está detrás del inodoro.','No vuelva a descargar.','Ponga toallas para contener el agua.']],'Desagüe tapado':[0,'Puede esperar unas horas',['No eche químicos: complican la reparación.','No use ese desagüe por ahora.','Fíjese si otros desagües también están lentos.']],'Gotea un grifo':[0,'Se puede programar',['Cierre la llave debajo del lavamanos.','Tome una foto del grifo y de la marca.','Envíenosla para llevar la pieza correcta.']],'No sale agua caliente':[0,'Se puede programar',['Revise si se disparó el interruptor del calentador.','Si es de gas y huele a gas, salga y llame a emergencias.','Envíe una foto de la etiqueta del equipo.']]};
+elegir($$('#op button'),b=>{const d=P[b.textContent];$('#u').textContent=d[1];$('#u').className=d[0]?'ya':'';$('#p').replaceChildren(...d[2].map(x=>{const l=document.createElement('li');l.textContent=x;return l}));$('#b').dataset.wa=`Hola, necesito un plomero: ${b.textContent.toLowerCase()}`});
+</script>
+</body>
+</html>
